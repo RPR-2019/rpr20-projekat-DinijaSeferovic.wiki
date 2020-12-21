@@ -8,7 +8,7 @@
 4. Da li korisnici trebaju da se prijavljuju i prave račun?
 5. Da li radnici trebaju imati svoje račune?
 6. Koje sve uslove potencijalni udomitelj treba da ispunjava?
-7. Ko odobrava udomljavanje/smještanje  ljubimaca?
+7. Ko odobrava udomljavanje/smještanje ljubimaca?
 8. Koje podatke o životinji korisnik treba da sazna?
 9. Kako se prikupljaju podaci o životinjama?
 10. Da li treba biti omogućena pretraga, ako da, po čemu?

@@ -11,5 +11,6 @@
 7. Ko odobrava udomljavanje/smještanje ljubimaca?
 8. Koje podatke o životinji korisnik treba da sazna?
 9. Kako se prikupljaju podaci o životinjama?
-10. Da li treba biti omogućena pretraga, ako da, po čemu?
-11. Da li postoje neke funkcionalnosti koje su vam potrebne a nisu spomenute kroz pitanja?
+10. Na koji način se obavlja smještanje životinja i da li samo korisnici mogu smještati životinje?
+11. Da li treba biti omogućena pretraga, ako da, po čemu?
+12. Da li postoje neke funkcionalnosti koje su vam potrebne a nisu spomenute kroz pitanja?

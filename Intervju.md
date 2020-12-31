@@ -10,6 +10,12 @@ Korisnici će morati napraviti račune sa osnovnim informacijama kako bi koristi
 
 _Kada korisnik podnese zahtjev i uđe u razmatranje, da li on naknadno dobija informaciju o tome da mu je zahtjev odobren putem aplikacije?_
 
+Dobija i putem aplikacije
+
 _Može li korisnik da povuče zahtjev?_
 
+Može, prije nego dobije obavijest da je zahtjev obrađen
+
 _Na osnovu kojih karakteristika će korisnici moći da filtriraju i tako traže ljubimca po svojoj mjeri?_
+
+Ljubimci ce se moći filtrirati po vrsti životinje (pas/mačka), po rasi i starosti
